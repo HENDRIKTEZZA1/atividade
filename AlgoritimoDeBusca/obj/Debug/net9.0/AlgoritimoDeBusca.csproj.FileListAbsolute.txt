@@ -1,0 +1,14 @@
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\bin\Debug\net9.0\AlgoritimoDeBusca.exe
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\bin\Debug\net9.0\AlgoritimoDeBusca.deps.json
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\bin\Debug\net9.0\AlgoritimoDeBusca.runtimeconfig.json
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\bin\Debug\net9.0\AlgoritimoDeBusca.dll
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\bin\Debug\net9.0\AlgoritimoDeBusca.pdb
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.AssemblyInfoInputs.cache
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.AssemblyInfo.cs
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.csproj.CoreCompileInputs.cache
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.dll
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\refint\AlgoritimoDeBusca.dll
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.pdb
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\AlgoritimoDeBusca.genruntimeconfig.cache
+C:\Users\HENDRIK\OneDrive\Desktop\atividade\AlgoritimoDeBusca\obj\Debug\net9.0\ref\AlgoritimoDeBusca.dll
